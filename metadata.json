@@ -1,0 +1,6 @@
+{
+  "name": "Find My Store — Oman Mall",
+  "description": "Interactive illustrative indoor wayfinding guide, shop directory, route finder, and local store assistant for Oman Mall.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
